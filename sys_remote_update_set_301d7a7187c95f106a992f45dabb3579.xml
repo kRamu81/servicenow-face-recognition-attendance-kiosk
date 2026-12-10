@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-12-10 02:41:42">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description>Update set containing app installation instructions</description>
+<inserted/>
+<name>Campus Attendance install version 1.0.1 20261209183440</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>797b72bd87895f106a992f45dabb3553</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>kanamram@gmail.com</sys_created_by>
+<sys_created_on>2026-12-10 02:41:41</sys_created_on>
+<sys_id>301d7a7187c95f106a992f45dabb3579</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>kanamram@gmail.com</sys_updated_by>
+<sys_updated_on>2026-12-10 02:41:41</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_upgrade_plan_item_317b72bd87895f106a992f45dabb354b</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_upgrade_plan_item"><sys_upgrade_plan_item action="INSERT_OR_UPDATE"><active>true</active><additional_parameters/><auto_generated>false</auto_generated><customization_version/><id>a8c8859e93585b10b308b7c47aba1058</id><last_published/><last_refreshed/><name>Campus Attendance</name><notes/><scope>x_ikwa_campus_at_0</scope><source/><state/><status_message/><sys_class_name>sys_upgrade_plan_item</sys_class_name><sys_created_by>kanamram@gmail.com</sys_created_by><sys_created_on>2026-12-10 02:34:39</sys_created_on><sys_id>317b72bd87895f106a992f45dabb354b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Campus Attendance</sys_name><sys_package display_value="Campus Attendance" source="x_ikwa_campus_at_0">a8c8859e93585b10b308b7c47aba1058</sys_package><sys_policy/><sys_scope display_value="Campus Attendance">a8c8859e93585b10b308b7c47aba1058</sys_scope><sys_update_name>sys_upgrade_plan_item_317b72bd87895f106a992f45dabb354b</sys_update_name><sys_updated_by>kanamram@gmail.com</sys_updated_by><sys_updated_on>2026-12-10 02:34:39</sys_updated_on><type>application</type><upgrade_plan/><version>1.0.1</version></sys_upgrade_plan_item></record_update>]]></payload>
+<payload_hash>1878283977</payload_hash>
+<remote_update_set display_value="Campus Attendance install version 1.0.1 20261209183440">301d7a7187c95f106a992f45dabb3579</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>kanamram@gmail.com</sys_created_by>
+<sys_created_on>2026-12-10 02:41:41</sys_created_on>
+<sys_id>b81d7a7187c95f106a992f45dabb3579</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a25dcd85d10000001</sys_recorded_at>
+<sys_updated_by>kanamram@gmail.com</sys_updated_by>
+<sys_updated_on>2026-12-10 02:41:41</sys_updated_on>
+<table/>
+<target_name>Campus Attendance</target_name>
+<type>App Install</type>
+<update_domain>global</update_domain>
+<update_guid>b17b72bd29895f106bf58fc45c63b64f</update_guid>
+<update_guid_history>b17b72bd29895f106bf58fc45c63b64f:1878283977</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
